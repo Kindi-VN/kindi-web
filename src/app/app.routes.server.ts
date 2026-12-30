@@ -34,8 +34,9 @@ export const serverRoutes: ServerRoute[] = [
   // Chi tiết nhóm: id không biết trước ở build time → render client-side (giống social/:postId)
   { path: 'groups/:id', renderMode: RenderMode.Client },
   { path: 'get-offer', renderMode: RenderMode.Prerender },
-  { path: 'suppliers', renderMode: RenderMode.Prerender },
-  { path: 'talent', renderMode: RenderMode.Prerender },
+  // Tạm ẩn trang Nguồn cung + Tuyển dụng: bỏ route nên bỏ luôn prerender.
+  // { path: 'suppliers', renderMode: RenderMode.Prerender },
+  // { path: 'talent', renderMode: RenderMode.Prerender },
   { path: 'community', renderMode: RenderMode.Prerender },
   { path: 'partner', renderMode: RenderMode.Prerender },
   { path: 'social', renderMode: RenderMode.Prerender },
