@@ -10,7 +10,7 @@ export type LoadingType = 'dots' | 'spinner' | 'skeleton' | 'pulse' | 'logo' | '
  *
  * QUY TẮC CHỌN KIỂU TẢI (theo ngữ cảnh):
  * - `dots`      → CHỦ ĐẠO và là MẶC ĐỊNH: mọi khối tải (trang, card, ô bảng) — nhẹ, không giả định bố cục.
- * - `logo`      → tải cả trang / lần vào đầu: giữ thương hiệu (tia chớp + tên app), kèm chấm động.
+ * - `logo`      → tải cả trang / lần vào đầu: giữ thương hiệu (icon chữ K + tên app), kèm chấm động.
  * - `skeleton`  → danh sách/bảng đã biết bố cục: giữ chỗ như nội dung thật, không nhảy layout.
  * - `spinner`   → khi cần một vòng xoay cho thao tác đang chạy (ví dụ trong khối nhỏ).
  * - `pulse`     → chờ rất ngắn cho một ô/badge (không dùng cho cả trang).
@@ -71,7 +71,7 @@ export type LoadingType = 'dots' | 'spinner' | 'skeleton' | 'pulse' | 'logo' | '
       <!-- Logo -->
       <div *ngIf="type === 'logo'" class="flex items-center justify-center flex-col gap-3">
         <div class="logo-icon">
-          <i class="fa-solid fa-bolt text-5xl" [ngClass]="getColorText()"></i>
+          <app-brand-logo size="lg" />
         </div>
         <span *ngIf="text" class="text-gray-500 text-sm">{{ text }}</span>
       </div>
@@ -312,9 +312,5 @@ export class LoadingComponent {
     const size = this.pulseSizeClasses[this.size];
     const color = this.colorClasses[this.color as keyof typeof this.colorClasses]?.split(' ')[0] || this.colorClasses.primary.split(' ')[0];
     return `${size} ${color}`;
-  }
-
-  getColorText(): string {
-    return this.colorClasses[this.color as keyof typeof this.colorClasses]?.split(' ')[2] || this.colorClasses.primary.split(' ')[2];
   }
 }
