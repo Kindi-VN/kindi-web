@@ -50,8 +50,9 @@ export const guestRoutes: Routes = [
             { path: 'groups', loadComponent: () => import('@pages/groups/groups.component').then(m => m.GroupsComponent) },
             { path: 'groups/:id', loadComponent: () => import('@pages/groups/detail/group-detail.component').then(m => m.GroupDetailComponent) },
             { path: 'get-offer', loadComponent: () => import('@pages/get-offer/get-offer.component').then(m => m.GetOfferComponent) },
-            { path: 'suppliers', loadComponent: () => import('@pages/suppliers/suppliers.component').then(m => m.SuppliersComponent) },
-            { path: 'talent', loadComponent: () => import('@pages/talent/talent.component').then(m => m.TalentComponent) },
+            // Tạm ẩn trang Nguồn cung + Tuyển dụng: bỏ route (link trực tiếp rơi về trang chủ), giữ lại để bật lại sau.
+            // { path: 'suppliers', loadComponent: () => import('@pages/suppliers/suppliers.component').then(m => m.SuppliersComponent) },
+            // { path: 'talent', loadComponent: () => import('@pages/talent/talent.component').then(m => m.TalentComponent) },
             { path: 'community', loadComponent: () => import('@pages/community/community.component').then(m => m.CommunityComponent) },
             { path: 'partner', loadComponent: () => import('@pages/partner/partner.component').then(m => m.PartnerComponent) },
             {

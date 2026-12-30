@@ -7,8 +7,8 @@ export type BrandLogoSize = 'sm' | 'md' | 'lg' | 'xl';
  * Chữ thương hiệu "Kindi" cho các trang hướng người dùng (trang chủ, header/footer công khai, màn tải
  * toàn trang).
  *
- * Chỉ dùng CSS + token của app (không thêm font/ảnh): ô vuông gradient với tia chớp, tên thương hiệu
- * đổ gradient, chấm nhấn màu accent và dòng mô tả ngắn.
+ * Chỉ dùng CSS + token của app (không thêm font/ảnh): ô vuông gradient với chữ K (trùng icon app
+ * favicon.svg), tên thương hiệu đổ gradient, chấm nhấn màu accent và dòng mô tả ngắn.
  *
  * Cách dùng:
  * ```html
@@ -23,9 +23,7 @@ export type BrandLogoSize = 'sm' | 'md' | 'lg' | 'xl';
         <span class="brand" [class.brand--sm]="size === 'sm'" [class.brand--lg]="size === 'lg'"
             [class.brand--xl]="size === 'xl'" [class.brand--on-dark]="variant === 'onDark'"
             [class.brand--echo]="echo">
-            <span class="brand__mark" aria-hidden="true">
-                <i class="fa-solid fa-bolt"></i>
-            </span>
+            <span class="brand__mark" aria-hidden="true">K</span>
 
             <span class="brand__text">
                 <span class="brand__name-wrap">

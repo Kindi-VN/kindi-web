@@ -40,7 +40,7 @@
     --brand-gap: 0.875rem;
 }
 
-/* Ô vuông gradient + tia chớp */
+/* Ô vuông màu thương hiệu + chữ K — trùng icon app (public/favicon.svg) */
 .brand__mark {
     display: inline-flex;
     align-items: center;
@@ -49,9 +49,11 @@
     width: var(--brand-mark);
     height: var(--brand-mark);
     border-radius: var(--brand-mark-radius);
-    background: linear-gradient(135deg, var(--accent) 0%, color-mix(in srgb, var(--accent) 55%, #14b8a6) 100%);
+    background: var(--accent);
     color: #fff;
-    font-size: calc(var(--brand-mark) * 0.45);
+    font-size: calc(var(--brand-mark) * 0.52);
+    font-weight: 700;
+    line-height: 1;
     box-shadow: 0 6px 16px -6px color-mix(in srgb, var(--accent) 70%, transparent);
 }
 

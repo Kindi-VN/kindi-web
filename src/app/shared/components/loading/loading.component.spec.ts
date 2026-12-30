@@ -81,13 +81,13 @@ describe('LoadingComponent', () => {
         expect(getComputedStyle(dots[0] as HTMLElement).animationName).toContain('flow');
     });
 
-    it('kiểu logo giữ class của bộ icon (không bị binding ghi đè)', () => {
+    it('kiểu logo dùng chữ thương hiệu dùng chung (không còn icon rời)', () => {
         const fixture = create({ type: 'logo' as LoadingType });
-        const icon = fixture.nativeElement.querySelector('.logo-icon i') as HTMLElement;
+        const logo = fixture.nativeElement.querySelector('.logo-icon app-brand-logo') as HTMLElement;
 
-        expect(icon.classList).toContain('fa-solid');
-        expect(icon.classList).toContain('text-5xl');
-        expect(icon.classList).toContain('text-primary');
+        expect(logo).toBeTruthy();
+        expect(logo.querySelector('.brand__mark')!.textContent).toContain('K');
+        expect(fixture.nativeElement.querySelector('.logo-icon i')).toBeNull();
     });
 
     it('fullScreen: overlay wordmark 2 lớp (bóng mờ + chữ) và vệt sáng tiến trình', () => {
@@ -101,10 +101,10 @@ describe('LoadingComponent', () => {
         expect(block(fixture)).toBeNull();
     });
 
-    it('kiểu logo hiện tia chớp thương hiệu (dùng cho tải cả trang)', () => {
+    it('kiểu logo hiện chữ thương hiệu (dùng cho tải cả trang)', () => {
         const fixture = create({ type: 'logo' as LoadingType });
 
-        expect(fixture.nativeElement.querySelector('.logo-icon i')).toBeTruthy();
+        expect(fixture.nativeElement.querySelector('.logo-icon .brand__mark')).toBeTruthy();
         expect(fixture.nativeElement.querySelectorAll('.dot').length).toBe(0);
     });
 });

@@ -10,12 +10,14 @@
         <a routerLink="/home" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">
             {{ 'NAV_SOLUTIONS' | translate }}
         </a>
+        <!-- Tạm ẩn trang Nguồn cung + Tuyển dụng: bỏ route, mục menu giữ lại để bật lại sau.
         <a routerLink="/suppliers" routerLinkActive="active">
             {{ 'NAV_SUPPLIERS' | translate }}
         </a>
         <a routerLink="/talent" routerLinkActive="active">
             {{ 'NAV_TALENT' | translate }}
         </a>
+        -->
         <a routerLink="/social" routerLinkActive="active">
             {{ 'NAV_COMMUNITY' | translate }}
         </a>
@@ -85,12 +87,14 @@
             (click)="closeMobileMenu()">
             <i class="fas fa-home"></i> {{ 'NAV_SOLUTIONS' | translate }}
         </a>
+        <!-- Tạm ẩn trang Nguồn cung + Tuyển dụng: bỏ route, mục menu giữ lại để bật lại sau.
         <a routerLink="/suppliers" routerLinkActive="active" (click)="closeMobileMenu()">
             <i class="fas fa-truck"></i> {{ 'NAV_SUPPLIERS' | translate }}
         </a>
         <a routerLink="/talent" routerLinkActive="active" (click)="closeMobileMenu()">
             <i class="fas fa-user-graduate"></i> {{ 'NAV_TALENT' | translate }}
         </a>
+        -->
         <a routerLink="/social" routerLinkActive="active" (click)="closeMobileMenu()">
             <i class="fas fa-users"></i> {{ 'NAV_COMMUNITY' | translate }}
         </a>

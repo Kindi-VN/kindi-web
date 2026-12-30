@@ -17,12 +17,13 @@ describe('BrandLogoComponent', () => {
         return fixture;
     }
 
-    it('mặc định hiện tên thương hiệu kèm tia chớp, không có dòng mô tả', () => {
+    it('mặc định hiện tên thương hiệu kèm ô chữ K, không có dòng mô tả', () => {
         const fixture = create();
         const element = fixture.nativeElement as HTMLElement;
 
         expect(element.querySelector('.brand__name')!.textContent).toContain('Kindi');
-        expect(element.querySelector('.brand__mark i')).toBeTruthy();
+        expect(element.querySelector('.brand__mark')!.textContent).toContain('K');
+        expect(element.querySelector('.brand__mark i')).toBeNull();
         expect(element.querySelector('.brand__tagline')).toBeNull();
     });
 
